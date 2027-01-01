@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import { HAUPTVORSTAND } from '../data/vorstand';
 import { Mail, Phone, ExternalLink, ArrowRight, ShieldCheck } from 'lucide-react';
 
-const executiveBoard = HAUPTVORSTAND.filter(m => m.geschaeftsfuehrend);
+const executiveBoard = HAUPTVORSTAND.filter(m => m.geschaeftsfuehrend && !m.unbesetzt);
 ---
 
 <Layout title="Impressum - SG Gersfeld 1813 e.V.">

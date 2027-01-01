@@ -5,6 +5,7 @@ export interface BoardMember {
   email?: string;
   kommissarisch?: boolean;
   geschaeftsfuehrend?: boolean;
+  unbesetzt?: boolean;
 }
 
 export interface Schiesswart {
@@ -39,7 +40,7 @@ export interface RangeOfficer {
 }
 
 export const HAUPTVORSTAND: BoardMember[] = [
-  { funktion: '1. Vorsitzender', vorname: 'André', nachname: 'Erdmann', email: 'a.erdmann@sg-gersfeld.de', kommissarisch: true, geschaeftsfuehrend: true },
+  { funktion: '1. Vorsitzender', vorname: '', nachname: '', geschaeftsfuehrend: true, unbesetzt: true },
   { funktion: '2. Vorsitzender', vorname: 'Maria', nachname: 'Schwarz', email: 'm.schwarz@sg-gersfeld.de', kommissarisch: true, geschaeftsfuehrend: true },
   { funktion: '1. Kassierer', vorname: 'Dominik', nachname: 'Schmidt', email: 'd.schmidt@sg-gersfeld.de', kommissarisch: false, geschaeftsfuehrend: true },
   { funktion: '2. Kassierer', vorname: 'Michael', nachname: 'Dellschow', email: 'm.dellschow@sg-gersfeld.de', kommissarisch: true, geschaeftsfuehrend: false },
